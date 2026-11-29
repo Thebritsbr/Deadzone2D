@@ -1,8 +1,9 @@
 {
     "Files":  [
-                  "Deadzone3D.exe"
+                  "Deadzone3DApp.exe",
+                  "Deadzone3DApp.dll"
               ],
-    "PackageUrl":  "https://github.com/Thebritsbr/Deadzone3D/releases/download/v1.2.0/DeadzoneSetup_v1.2.0.exe",
-    "Version":  "1.2.0",
-    "Notes":  "Deadzone3D 1.2.0 - full 3D edition."
+    "PackageUrl":  "https://github.com/Thebritsbr/Deadzone3D/releases/download/v1.2.9/DeadzoneSetup_v1.2.9.exe",
+    "Version":  "1.2.9",
+    "Notes":  "Deadzone3D 1.2.9 - C# MonoGame first-person edition."
 }
